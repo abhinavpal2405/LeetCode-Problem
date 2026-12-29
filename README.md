@@ -343,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2491-smallest-even-multiple](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/2491-smallest-even-multiple) |
 | [2556-convert-the-temperature](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/2556-convert-the-temperature) |
 | [2571-find-the-pivot-integer](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/2571-find-the-pivot-integer) |
+| [2651-calculate-delayed-arrival-time](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/2651-calculate-delayed-arrival-time) |
 | [2812-find-the-maximum-achievable-number](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/2812-find-the-maximum-achievable-number) |
 | [3172-divisible-and-non-divisible-sums-difference](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/3172-divisible-and-non-divisible-sums-difference) |
 | [3227-find-missing-and-repeated-values](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/3227-find-missing-and-repeated-values) |
