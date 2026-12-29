@@ -349,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3172-divisible-and-non-divisible-sums-difference](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/3172-divisible-and-non-divisible-sums-difference) |
 | [3227-find-missing-and-repeated-values](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/3227-find-missing-and-repeated-values) |
 | [3279-alice-and-bob-playing-flower-game](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/3279-alice-and-bob-playing-flower-game) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3830-find-closest-person](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/3830-find-closest-person) |
 ## Bit Manipulation
 |  |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1786-count-the-number-of-consistent-strings](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/1786-count-the-number-of-consistent-strings) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2308-divide-array-into-equal-pairs](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/2308-divide-array-into-equal-pairs) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/abhinavpal2405/LeetCode-Problem/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Recursion
 |  |
 | ------- |
